@@ -7,6 +7,7 @@ Everything here is written and maintained by its authors, not by the Wasp team. 
 ## Deployment
 
 - [Zerops](guides/deployment/zerops.md) - Deploy the client, server and PostgreSQL from source, with an optional one-click recipe. _Tested with Wasp 0.26._
+- [SnapDeploy](guides/deployment/snapdeploy.md) - Deploy the client and server as Docker containers with a managed PostgreSQL. _Tested with Wasp 0.25._
 
 ## Contributing
 
